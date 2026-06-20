@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio de Louis</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; color: #333; line-height: 1.6; }
+        header { background: #2c3e50; color: white; padding: 3rem 0; text-align: center; }
+        header h1 { margin: 0; font-size: 2.5rem; }
+        header p { font-size: 1.2rem; margin-top: 5px; opacity: 0.8; }
+        
+        /* Style du nouveau menu de navigation */
+        nav { margin-top: 20px; }
+        nav a { color: #3498db; margin: 0 15px; text-decoration: none; font-size: 1.1rem; }
+        nav a:hover { text-decoration: underline; color: #fff; }
+        
+        .container { max-width: 900px; margin: 20px auto; padding: 0 20px; }
+        section { margin-bottom: 3rem; padding-top: 20px; }
+        h2 { border-bottom: 2px solid #3498db; padding-bottom: 5px; display: inline-block; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .card { background: #f9f9f9; padding: 20px; border-radius: 8px; border: 1px solid #ddd; transition: transform 0.2s; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .card h3 { margin-top: 0; color: #2c3e50; }
+        footer { text-align: center; padding: 20px; background: #eee; margin-top: 40px; font-size: 0.9rem; }
+        a { color: #3498db; text-decoration: none; font-weight: bold; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Louis Faure</h1>
+        <p>Étudiant en 1ère année de BUT GEII</p>
+        
+        <nav>
+            <a href="#a-propos">À propos</a>
+            <a href="#projets">Projets</a>
+            <a href="#passions">Passions</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section id="a-propos">
+            <h2>À Propos de moi</h2>
+            <p>Passionné par l'électronique et l'informatique industrielle, je suis actuellement à la recherche d'un stage pour mettre en pratique mes connaissances en automatismes et en programmation de microcontrôleurs.</p>
+        </section>
+
+        <section id="projets">
+            <h2>Mes Projets</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Thermomètre de bain pour bébé</h3>
+                    <p>thermomètre pour permettre de savoir quelle est la bonne température de bain pour un bébé.</p>
+                    <a href="projet1.html">Voir le projet &rarr;</a>
+                </div>
+                <div class="card">
+                    <h3>Kart à Hélice</h3>
+                    <p>Mini Kart télécommander pour faire une course dans l'IUT avec toute les classes.</p>
+                    <a href="projet2.html">Voir le projet &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+                <section id="passions">
+            <h2>Mes Passions</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Jeux vidéo</h3>
+                    <p>J'aime beaucoup jouer aux jeux avec mes amis et avoir le meilleur niveau dans mes jeux favoris.</p>
+                    <a href="jeux.html">En savoir plus &rarr;</a>
+                </div>
+                <div class="card">
+                    <h3>Création numérique</h3>
+                    <p>Je suis intéressé par tout type de création : musique, montage, motion design, 3D, colorimétrie et autres.</p>
+                    <a href="creation.html">Découvrir mes créations &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Tu veux travailler avec moi ? N'hésite pas à m'envoyer un message !</p>
+            <ul>
+                <li>Email : <a href="pro.faure.louis@gmail.com">pro.faure.louis@gmail.com</a></li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Louis Faure. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>

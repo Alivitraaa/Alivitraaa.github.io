@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeux Vidéo - Portfolio Louis Faure</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; color: #333; line-height: 1.6; }
+        header { background: #2c3e50; color: white; padding: 2rem 0; text-align: center; }
+        header h1 { margin: 0; font-size: 2rem; }
+        .container { max-width: 800px; margin: 30px auto; padding: 0 20px; }
+        .btn-retour { display: inline-block; margin-bottom: 20px; color: #3498db; text-decoration: none; font-weight: bold; }
+        .btn-retour:hover { text-decoration: underline; }
+        h2 { border-bottom: 2px solid #3498db; padding-bottom: 5px; color: #2c3e50; }
+        .details-box { background: #f9f9f9; padding: 20px; border-radius: 8px; border: 1px solid #ddd; margin-bottom: 20px; }
+        
+        /* Style pour la galerie des jeux préférés */
+        .games-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 15px; margin-top: 20px; }
+        .game-card { background: white; border: 1px solid #eee; border-radius: 8px; padding: 10px; text-align: center; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+        .game-card img { max-width: 100%; height: auto; border-radius: 6px; margin-bottom: 8px; aspect-ratio: 16/9; object-fit: cover; }
+        .game-card h4 { margin: 5px 0 0 0; color: #2c3e50; font-size: 0.95rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Passion : Jeux Vidéo</h1>
+    </header>
+
+    <div class="container">
+        <a href="index.html" class="btn-retour">&larr; Retour à l'accueil</a>
+
+        <section class="details-box">
+            <h2>L'univers des Jeux Vidéo</h2>
+            <p>Le jeu vidéo est bien plus qu'un simple passe-temps. C'est un moyen de me dépasser, de travailler en équipe.</p>
+            <p>J'apprécie particulièrement les jeux compétitifs où l'esprit d'équipe et la communication sont essentiels pour atteindre le meilleur niveau possible. Cela m'apprend la réactivité et la prise de décision rapide. Mais j'aime aussi apprécier les beaux jeux avec une histoire Profonde.</p>
+        </section>
+
+        <section class="details-box">
+            <h2>Exemple de jeux</h2>
+            <div class="games-grid">
+                
+                <div class="game-card">
+                    <img src="rust.jpg" alt="Rust">
+                    <h4>Rust</h4>
+                </div>
+                
+                <div class="game-card">
+                    <img src="fc26.jpg" alt="FC 26">
+                    <h4>FC 26</h4>
+                </div>
+                
+                <div class="game-card">
+                    <img src="zelda.jpg" alt="Zelda Ocarina Of Time">
+                    <h4>Zelda : Ocarina Of Time</h4>
+                </div>
+                
+                <div class="game-card">
+                    <img src="brawlhalla.jpg" alt="Brawlhalla">
+                    <h4>Brawlhalla</h4>
+                </div>
+                
+                <div class="game-card">
+                    <img src="cs2.jpg" alt="CS2">
+                    <h4>CS2</h4>
+                </div>
+                
+                <div class="game-card">
+                    <img src="fivem.jpg" alt="GTA 5">
+                    <h4>GTA 5</h4>
+                </div>
+                
+                <div class="game-card">
+                    <img src="warzone.jpg" alt="Warzone">
+                    <h4>Warzone</h4>
+                </div>
+  
+                <div class="game-card">
+                    <img src="ghost.jpg" alt="Ghost of Yōtei">
+                    <h4>Ghost of Yōtei</h4>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>

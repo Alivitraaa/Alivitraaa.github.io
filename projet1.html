@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet TDB - Mon Portfolio</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; color: #333; line-height: 1.6; }
+        header { background: #2c3e50; color: white; padding: 2rem 0; text-align: center; }
+        header h1 { margin: 0; font-size: 2rem; }
+        .container { max-width: 800px; margin: 30px auto; padding: 0 20px; }
+        .btn-retour { display: inline-block; margin-bottom: 20px; color: #3498db; text-decoration: none; font-weight: bold; }
+        .btn-retour:hover { text-decoration: underline; }
+        h2 { border-bottom: 2px solid #3498db; padding-bottom: 5px; color: #2c3e50; }
+        .details-box { background: #f9f9f9; padding: 20px; border-radius: 8px; border: 1px solid #ddd; margin-bottom: 20px; }
+        ul { padding-left: 20px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Projet Thermomètre de bain pour bébé</h1>
+    </header>
+
+    <div class="container">
+        <a href="index.html" class="btn-retour">&larr; Retour à l'accueil</a>
+
+        <section class="details-box">
+            <h2>Présentation du projet</h2>
+            <p>Conception et réalisation d'un Thermomètre de Bain pour l'entreprise Baby Corporation. L'objectif était de développer un dispositif de sécurité économique capable d'indiquer visuellement si l'eau du bain est trop froide, idéale, ou trop chaude. Ce projet de 40 heures a été mené de bout en bout en respectant un cycle de développement industriel en V.</p>
+        </section>
+
+        <section class="details-box">
+            <h2>Compétences et Technologies utilisées</h2>
+            <ul>
+                <li><strong>Conception Électronique :</strong> Création d'un circuit imprimé double face sous contraintes de dimensions, et intégration d'une gestion d'alimentation par accumulateur Li-Po 2S pour garantir une autonomie supérieure à 24 heures.</li>
+                <li><strong>Acquisition et Traitement :</strong> Mise en place d'un étage d'acquisition de la température ambiante et développement d'un cœur de traitement pour comparer en temps réel les valeurs mesurées aux seuils de sécurité stricts.</li>
+                <li><strong>Signalisation :</strong> Pilotage d'interfaces lumineuses avec des contraintes d'intensité précises pour informer l'utilisateur de l'état de l'eau : bleu (trop froid), vert (tiède/idéal) et rouge (trop chaud).</li>
+            </ul>
+        </section>
+
+        <section class="details-box">
+            <h2>Résultats et Fonctionnement</h2>
+            <p>Le prototype final est 100% fonctionnel et répond parfaitement au cahier des charges. Pour valider la précision du système, le circuit a été soumis à une série de tests rigoureux dans une étuve thermique.</p>
+        </section>
+        <section class="details-box">
+            <h2>Photo</h2>
+            <p>Voici le résultat de l'essai en étuve:</p>
+            
+            <img src="projet-tdb.jpg" alt="Mon montage Arduino sur plaque d'essai" style="max-width: 100%; border-radius: 8px; margin-top: 15px;">
+            
+        </section>
+    </div>
+
+</body>
+</html>
